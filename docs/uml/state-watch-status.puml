@@ -1,0 +1,14 @@
+@startuml state-watch-status
+!include style.iuml
+title CineShelf - watch status (State pattern)
+[*] --> PLANNED : add
+PLANNED --> WATCHING : start / log progress
+PLANNED --> DROPPED : drop
+WATCHING --> WATCHING : log episodes
+WATCHING --> COMPLETED : last episode / movie watched
+WATCHING --> DROPPED : drop
+DROPPED --> WATCHING : resume
+COMPLETED --> [*]
+note right of PLANNED : cannot be rated yet
+note right of COMPLETED : rating still allowed
+@enduml

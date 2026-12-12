@@ -1,0 +1,110 @@
+@startuml class-application
+!include style.iuml
+title CineShelf - application layer: Facade, Command, Observer, Strategy, Template Method
+
+class ConsoleApp {
+  - options : Map<String, Runnable>
+  + run()
+}
+class LibraryFacade <<Facade>> {
+  + addTitle(spec : TitleSpec) : Title
+  + logProgress(id : int, episodes : int) : Title
+  + changeStatus(id : int, action : String) : Title
+  + rate(id : int, stars : int) : Title
+  + undo() : String
+  + get(id : int) : Title
+  + search(filter : String) : List<Title>
+  + recommend(mode : String, minutes : int) : List<Title>
+  + stats() : LibraryStats
+  + export(format : String, path : Path) : int
+}
+ConsoleApp --> LibraryFacade
+
+package "Command" <<Rectangle>> {
+  interface Command {
+    + execute()
+    + undo()
+    + description() : String
+  }
+  class CommandHistory {
+    - done : Deque<Command>
+    + run(c : Command)
+    + undoLast() : Command
+  }
+  abstract class TitleChangeCommand {
+    + execute() {final}
+    + undo() {final}
+    # {abstract} apply()
+  }
+  class AddTitleCommand
+  class LogProgressCommand
+  class ChangeStatusCommand
+  class RateTitleCommand
+  Command <|.. AddTitleCommand
+  Command <|.. TitleChangeCommand
+  TitleChangeCommand <|-- LogProgressCommand
+  TitleChangeCommand <|-- ChangeStatusCommand
+  TitleChangeCommand <|-- RateTitleCommand
+  CommandHistory o--> Command
+}
+LibraryFacade --> CommandHistory
+
+package "Observer" <<Rectangle>> {
+  class EventBus {
+    + subscribe(l : LibraryListener)
+    + publish(e : LibraryEvent)
+  }
+  interface LibraryListener {
+    + onEvent(e : LibraryEvent)
+  }
+  class AutoSaveListener
+  class MilestoneListener
+  LibraryListener <|.. AutoSaveListener
+  LibraryListener <|.. MilestoneListener
+  EventBus o--> LibraryListener
+}
+LibraryFacade --> EventBus
+
+package "Strategy" <<Rectangle>> {
+  interface RecommendationStrategy {
+    + name() : String
+    + recommend(library : List<Title>, minutes : int) : List<Title>
+  }
+  class ContinueWatchingStrategy
+  class FavoriteGenresStrategy
+  class QuickWatchStrategy
+  RecommendationStrategy <|.. ContinueWatchingStrategy
+  RecommendationStrategy <|.. FavoriteGenresStrategy
+  RecommendationStrategy <|.. QuickWatchStrategy
+}
+LibraryFacade o--> RecommendationStrategy
+
+package "Template Method" <<Rectangle>> {
+  abstract class ReportExporter {
+    + export(titles : List<Title>, path : Path) : int {final}
+    # {abstract} writeHeader(out : PrintWriter)
+    # {abstract} writeRow(out : PrintWriter, t : Title)
+    # writeFooter(out : PrintWriter, count : int)
+  }
+  class CsvExporter
+  class MarkdownExporter
+  ReportExporter <|-- CsvExporter
+  ReportExporter <|-- MarkdownExporter
+}
+LibraryFacade o--> ReportExporter
+
+interface TitleRepository {
+  + findAll() : List<Title>
+  + findById(id : int) : Optional<Title>
+  + save(t : Title)
+  + delete(id : int)
+  + nextId() : int
+  + flush()
+}
+class InMemoryTitleRepository
+class JsonFileTitleRepository
+TitleRepository <|.. InMemoryTitleRepository
+InMemoryTitleRepository <|-- JsonFileTitleRepository
+LibraryFacade --> TitleRepository
+AutoSaveListener --> TitleRepository
+@enduml

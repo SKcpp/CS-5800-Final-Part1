@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="465px" preserveAspectRatio="none" style="width:386px;height:465px;" version="1.1" viewBox="0 0 386 465" width="386px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="242" x="75.5" y="12.5938">CineShelf v1-initial (before refactoring)</text><!--MD5=[2116ae9d15982a9fe55107275d6cc2d7]
+class ConsoleApp--><rect fill="#FFFFFF" height="53.7295" id="ConsoleApp" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="226" x="77.5" y="23.7295"/><ellipse cx="148" cy="38.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M149.8594,42.9639 Q149.4219,43.1826 148.9219,43.292 Q148.4375,43.417 147.9063,43.417 Q145.9844,43.417 144.9688,42.1514 Q143.9688,40.8857 143.9688,38.4951 Q143.9688,36.1045 144.9688,34.8389 Q145.9844,33.5732 147.9063,33.5732 Q148.4375,33.5732 148.9375,33.6982 Q149.4375,33.8076 149.8594,34.042 L149.8594,36.1201 Q149.375,35.6826 148.9219,35.4795 Q148.4688,35.2607 147.9844,35.2607 Q146.9688,35.2607 146.4375,36.0889 Q145.9063,36.9014 145.9063,38.4951 Q145.9063,40.1045 146.4375,40.917 Q146.9688,41.7295 147.9844,41.7295 Q148.4688,41.7295 148.9219,41.5264 Q149.375,41.3232 149.8594,40.8701 L149.8594,42.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="77" x="167" y="43.4585">ConsoleApp</text><line style="stroke: #333333; stroke-width: 1.5;" x1="78.5" x2="302.5" y1="53.7295" y2="53.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="214" x="83.5" y="70.3232">+run()  // 167 lines, one big switch</text><!--MD5=[7dfbad56cecf72d9bb95d29a4ddf5fde]
+class LibraryService--><rect fill="#FFFFFF" height="171.8359" id="LibraryService" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="369" x="6" y="137.7295"/><ellipse cx="142.5" cy="152.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M144.3594,156.9639 Q143.9219,157.1826 143.4219,157.292 Q142.9375,157.417 142.4063,157.417 Q140.4844,157.417 139.4688,156.1514 Q138.4688,154.8857 138.4688,152.4951 Q138.4688,150.1045 139.4688,148.8389 Q140.4844,147.5732 142.4063,147.5732 Q142.9375,147.5732 143.4375,147.6982 Q143.9375,147.8076 144.3594,148.042 L144.3594,150.1201 Q143.875,149.6826 143.4219,149.4795 Q142.9688,149.2607 142.4844,149.2607 Q141.4688,149.2607 140.9375,150.0889 Q140.4063,150.9014 140.4063,152.4951 Q140.4063,154.1045 140.9375,154.917 Q141.4688,155.7295 142.4844,155.7295 Q142.9688,155.7295 143.4219,155.5264 Q143.875,155.3232 144.3594,154.8701 L144.3594,156.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="88" x="161.5" y="157.4585">LibraryService</text><line style="stroke: #333333; stroke-width: 1.5;" x1="7" x2="374" y1="167.7295" y2="167.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="71" x="12" y="184.3232">// 308 lines</text><line style="stroke: #333333; stroke-width: 1.5;" x1="7" x2="374" y1="191.459" y2="191.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="344" x="12" y="208.0527">+addTitle(type, name, year, genres, runtime, episodes)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="248" x="12" y="223.7822">+logProgress() / changeStatus() / rate()</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="306" x="12" y="239.5117">+recommend(mode, minutes)  // switch on mode</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="48" x="12" y="255.2412">+stats()</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="212" x="12" y="270.9707">+exportCsv() / exportMarkdown()</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="357" x="12" y="286.7002">+undo()  // copies the whole library before every change</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="174" x="12" y="302.4297">-save()  // called in 5 places</text><!--MD5=[90111e5cdc788a7ef73a3273c23dcc2b]
+class Title--><rect fill="#FFFFFF" height="85.1885" id="Title" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="271" x="55" y="369.7295"/><ellipse cx="173.5" cy="384.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M175.3594,388.9639 Q174.9219,389.1826 174.4219,389.292 Q173.9375,389.417 173.4063,389.417 Q171.4844,389.417 170.4688,388.1514 Q169.4688,386.8857 169.4688,384.4951 Q169.4688,382.1045 170.4688,380.8389 Q171.4844,379.5732 173.4063,379.5732 Q173.9375,379.5732 174.4375,379.6982 Q174.9375,379.8076 175.3594,380.042 L175.3594,382.1201 Q174.875,381.6826 174.4219,381.4795 Q173.9688,381.2607 173.4844,381.2607 Q172.4688,381.2607 171.9375,382.0889 Q171.4063,382.9014 171.4063,384.4951 Q171.4063,386.1045 171.9375,386.917 Q172.4688,387.7295 173.4844,387.7295 Q173.9688,387.7295 174.4219,387.5264 Q174.875,387.3232 175.3594,386.8701 L175.3594,388.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="26" x="192.5" y="389.4585">Title</text><line style="stroke: #333333; stroke-width: 1.5;" x1="56" x2="325" y1="399.7295" y2="399.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="219" x="61" y="416.3232">type : String  // "MOVIE" / "SERIES"</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="126" x="61" y="432.0527">status : WatchStatus</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="259" x="61" y="447.7822">// 10-argument constructor, public setters</text><!--MD5=[727e58010cb8a6be278a63b58f1b51b7]
+link ConsoleApp to LibraryService--><path d="M190.5,78.0695 C190.5,92.9295 190.5,112.4595 190.5,132.3395 " fill="none" id="ConsoleApp-&gt;LibraryService" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="190.5,137.3995,194.5,128.3995,190.5,132.3995,186.5,128.3995,190.5,137.3995" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[d4178e0c5ebd6c66f1005484043ca4fa]
+link LibraryService to Title--><path d="M190.5,309.7895 C190.5,328.5995 190.5,347.8495 190.5,364.4595 " fill="none" id="LibraryService-&gt;Title" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="190.5,369.5295,194.5,360.5295,190.5,364.5295,186.5,360.5295,190.5,369.5295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[fa2941ea0138b3bdbaf0285e0ab541df]
+@startuml class-v1
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title CineShelf v1-initial (before refactoring)
+class ConsoleApp {
+  + run()  // 167 lines, one big switch
+}
+class LibraryService {
+  // 308 lines
+  + addTitle(type, name, year, genres, runtime, episodes)
+  + logProgress() / changeStatus() / rate()
+  + recommend(mode, minutes)  // switch on mode
+  + stats()
+  + exportCsv() / exportMarkdown()
+  + undo()  // copies the whole library before every change
+  - save()  // called in 5 places
+}
+class Title {
+  type : String  // "MOVIE" / "SERIES"
+  status : WatchStatus
+  // 10-argument constructor, public setters
+}
+ConsoleApp - -> LibraryService
+LibraryService - -> Title
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

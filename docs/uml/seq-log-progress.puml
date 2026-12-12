@@ -1,0 +1,34 @@
+@startuml seq-log-progress
+!include style.iuml
+title CineShelf - log progress on a series (request to response)
+actor User
+participant ConsoleApp as CLI
+participant LibraryFacade as F
+participant TitleRepository as R
+participant CommandHistory as H
+participant LogProgressCommand as C
+participant Series as T
+participant WatchState as S
+participant EventBus as B
+participant AutoSaveListener as A
+
+User -> CLI : "3", id "2", episodes "3"
+CLI -> F : get(2)
+F -> R : require(2)
+R --> CLI : Series "Severance"
+CLI -> F : logProgress(2, 3)
+F -> R : require(2)
+F -> H : run(new LogProgressCommand(series, 3))
+H -> C : execute()
+C -> T : snapshot()
+C -> T : logProgress(3)
+T -> S : watch(this)
+S --> T : WatchingState
+T -> T : episodesWatched = 3\nmoveTo(WATCHING)
+H -> H : push(command)
+F -> B : publish(PROGRESS_LOGGED)
+B -> A : onEvent()
+A -> R : flush()  (writes library.json)
+F --> CLI : Series
+CLI --> User : "Severance -> WATCHING (3/9)"
+@enduml

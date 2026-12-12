@@ -1,0 +1,32 @@
+@startuml use-cases
+!include style.iuml
+title CineShelf - use cases
+left to right direction
+actor Viewer
+rectangle CineShelf {
+  usecase "UC1 Add title" as UC1
+  usecase "UC2 Log progress" as UC2
+  usecase "UC3 Change status" as UC3
+  usecase "UC4 Rate title" as UC4
+  usecase "UC5 Search library" as UC5
+  usecase "UC6 Get recommendation" as UC6
+  usecase "UC7 View stats" as UC7
+  usecase "UC8 Export report" as UC8
+  usecase "UC9 Undo last change" as UC9
+  usecase "Auto-save library" as SAVE
+}
+Viewer --> UC1
+Viewer --> UC2
+Viewer --> UC3
+Viewer --> UC4
+Viewer --> UC5
+Viewer --> UC6
+Viewer --> UC7
+Viewer --> UC8
+Viewer --> UC9
+UC1 ..> SAVE : <<include>>
+UC2 ..> SAVE : <<include>>
+UC3 ..> SAVE : <<include>>
+UC4 ..> SAVE : <<include>>
+UC9 ..> SAVE : <<include>>
+@enduml

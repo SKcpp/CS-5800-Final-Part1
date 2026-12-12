@@ -1,0 +1,85 @@
+@startuml class-domain
+!include style.iuml
+title CineShelf - domain: Title hierarchy, Builder, Factory, State, Memento, Singleton
+left to right direction
+
+abstract class Title {
+  - id : int
+  - name : String
+  - year : int
+  - genres : List<String>
+  - runtimeMinutes : int
+  - state : WatchState
+  - rating : Integer
+  + {abstract} type() : TitleType
+  + {abstract} logProgress(episodes : int)
+  + {abstract} sittingsLeft() : int
+  + {abstract} minutesWatched() : int
+  + start()
+  + drop()
+  + resume()
+  + rate(stars : int)
+  + status() : WatchStatus
+  + snapshot() : TitleSnapshot
+  + restore(s : TitleSnapshot)
+}
+class Movie
+class Series {
+  - totalEpisodes : int
+  - episodesWatched : int
+}
+Title <|-- Movie
+Title <|-- Series
+
+interface WatchState <<State>> {
+  + status() : WatchStatus
+  + start(t : Title) : WatchState
+  + drop(t : Title) : WatchState
+  + resume(t : Title) : WatchState
+  + watch(t : Title) : WatchState
+  + finish(t : Title) : WatchState
+  + checkCanRate(t : Title)
+  + {static} of(s : WatchStatus) : WatchState
+}
+class PlannedState <<Singleton>> {
+  + {static} INSTANCE
+}
+class WatchingState <<Singleton>> {
+  + {static} INSTANCE
+}
+class CompletedState <<Singleton>> {
+  + {static} INSTANCE
+}
+class DroppedState <<Singleton>> {
+  + {static} INSTANCE
+}
+WatchState <|.. PlannedState
+WatchState <|.. WatchingState
+WatchState <|.. CompletedState
+WatchState <|.. DroppedState
+Title o--> "1" WatchState : current state
+
+class TitleBuilder <<Builder>> {
+  + TitleBuilder(type : TitleType, name : String)
+  + year(y : int) : TitleBuilder
+  + genres(g : List<String>) : TitleBuilder
+  + runtimeMinutes(m : int) : TitleBuilder
+  + episodes(n : int) : TitleBuilder
+  + build() : TitleSpec
+}
+class TitleSpec <<record>>
+class TitleFactory <<Factory>> {
+  + create(id : int, spec : TitleSpec) : Title
+  + restore(id : int, spec : TitleSpec, s : TitleSnapshot) : Title
+}
+class TitleSnapshot <<Memento>> {
+  status : WatchStatus
+  episodesWatched : int
+  rating : Integer
+}
+TitleBuilder ..> TitleSpec : builds
+TitleFactory ..> TitleSpec : reads
+TitleFactory ..> Movie : creates
+TitleFactory ..> Series : creates
+Title ..> TitleSnapshot : creates / restores
+@enduml

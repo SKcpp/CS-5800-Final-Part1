@@ -1,0 +1,24 @@
+@startuml class-v1
+!include style.iuml
+title CineShelf v1-initial (before refactoring)
+class ConsoleApp {
+  + run()  // 167 lines, one big switch
+}
+class LibraryService {
+  // 308 lines
+  + addTitle(type, name, year, genres, runtime, episodes)
+  + logProgress() / changeStatus() / rate()
+  + recommend(mode, minutes)  // switch on mode
+  + stats()
+  + exportCsv() / exportMarkdown()
+  + undo()  // copies the whole library before every change
+  - save()  // called in 5 places
+}
+class Title {
+  type : String  // "MOVIE" / "SERIES"
+  status : WatchStatus
+  // 10-argument constructor, public setters
+}
+ConsoleApp --> LibraryService
+LibraryService --> Title
+@enduml

@@ -1,0 +1,20 @@
+@startuml seq-undo
+!include style.iuml
+title CineShelf - undo
+actor User
+participant ConsoleApp as CLI
+participant LibraryFacade as F
+participant CommandHistory as H
+participant LogProgressCommand as C
+participant Series as T
+participant EventBus as B
+
+User -> CLI : "9"
+CLI -> F : undo()
+F -> H : undoLast()
+H -> C : undo()
+C -> T : restore(snapshot taken before execute)
+F -> B : publish(CHANGE_UNDONE) -> auto-save
+F --> CLI : "log progress on Severance"
+CLI --> User : "Undid: log progress on Severance"
+@enduml

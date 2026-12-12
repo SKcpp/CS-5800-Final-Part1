@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="687px" preserveAspectRatio="none" style="width:587px;height:687px;" version="1.1" viewBox="0 0 587 687" width="587px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="138" x="236" y="12.5938">CineShelf - use cases</text><!--MD5=[dbef8648737da409999bc6c964119645]
+cluster CineShelf--><rect fill="#FFFFFF" height="637" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="479" x="97" y="39.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="64" x="304.5" y="54.3232">CineShelf</text><ellipse cx="206.0924" cy="87.948" fill="#FFFFFF" rx="59.0924" ry="14.2185" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="80" x="166.0924" y="92.3127">UC1 Add title</text><ellipse cx="206.1606" cy="153.6616" fill="#FFFFFF" rx="72.6606" ry="16.9321" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="115" x="148.6606" y="158.0264">UC2 Log progress</text><ellipse cx="206.0766" cy="223.7448" fill="#FFFFFF" rx="75.5766" ry="17.5153" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="122" x="145.0766" y="228.1095">UC3 Change status</text><ellipse cx="205.9017" cy="290.8098" fill="#FFFFFF" rx="60.9017" ry="14.5803" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="85" x="163.4017" y="295.1746">UC4 Rate title</text><ellipse cx="205.9883" cy="357.8272" fill="#FFFFFF" rx="73.4883" ry="17.0977" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="117" x="147.4883" y="362.1919">UC5 Search library</text><ellipse cx="206.0409" cy="430.7377" fill="#FFFFFF" rx="93.0409" ry="21.0082" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="162" x="125.0409" y="435.1024">UC6 Get recommendation</text><ellipse cx="206.1653" cy="502.5625" fill="#FFFFFF" rx="64.6653" ry="15.3331" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="158.6653" y="506.9273">UC7 View stats</text><ellipse cx="206.2485" cy="570.5792" fill="#FFFFFF" rx="72.2485" ry="16.8497" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="114" x="149.2485" y="574.9439">UC8 Export report</text><ellipse cx="206.2255" cy="641.8746" fill="#FFFFFF" rx="83.7255" ry="19.1451" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="141" x="135.7255" y="646.2393">UC9 Undo last change</text><ellipse cx="490.9951" cy="223.9285" fill="#FFFFFF" rx="68.9951" ry="16.199" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="106" x="437.9951" y="228.2933">Auto-save library</text><!--MD5=[5869b2a554be70855a8f96281976edba]
+entity Viewer--><ellipse cx="28" cy="328.2295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 1.5;"/><path d="M28,336.2295 L28,363.2295 M15,344.2295 L41,344.2295 M28,363.2295 L15,378.2295 M28,363.2295 L41,378.2295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="44" x="6" y="393.3232">Viewer</text><!--MD5=[ec4b4f0919dcaa615dac8b639e18e823]
+link Viewer to UC1--><path d="M34.01,318.2995 C42.47,257.9695 61.38,146.7695 89,118.7295 C103.36,104.1495 123.77,96.1895 143.47,91.9195 " fill="none" id="Viewer-&gt;UC1" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="148.46,90.9195,138.8479,88.773,143.5582,91.9056,140.4256,96.6159,148.46,90.9195" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[1d1ab1e8b748b67cf0befb7644f52c1c]
+link Viewer to UC2--><path d="M32.82,318.3995 C38.61,280.1595 53.05,222.9895 89,188.7295 C102.08,176.2595 119.45,168.2195 136.76,163.0395 " fill="none" id="Viewer-&gt;UC2" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="141.63,161.6495,131.8774,160.2759,136.8224,163.0231,134.0752,167.9681,141.63,161.6495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[780e35da736e7ed1fbfc5c504ff69cab]
+link Viewer to UC3--><path d="M44.46,318.5795 C54.38,298.0895 69.15,274.1195 89,258.7295 C103.28,247.6595 121.05,240.0695 138.34,234.8795 " fill="none" id="Viewer-&gt;UC3" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="143.21,233.4795,133.4537,232.1327,138.4062,234.8663,135.6726,239.8188,143.21,233.4795" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[0ef7432829d3fa9b8d0bd96edebf0f71]
+link Viewer to UC4--><path d="M50.24,343.5195 C61.41,336.5195 75.55,328.3895 89,322.7295 C110.03,313.8695 134.24,306.7495 155.08,301.4895 " fill="none" id="Viewer-&gt;UC4" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="160.02,300.2595,150.3221,298.5415,155.1668,301.4621,152.2462,306.3067,160.02,300.2595" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[f8ef9e2761507bc9fc5b158544c5e1f6]
+link Viewer to UC5--><path d="M50.23,357.7295 C69.42,357.7295 98.9,357.7295 126.99,357.7295 " fill="none" id="Viewer-&gt;UC5" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="132.22,357.7295,123.22,353.7295,127.22,357.7295,123.22,361.7295,132.22,357.7295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[d8f911540ec4893ba1cb46f8d8a4f681]
+link Viewer to UC6--><path d="M50.14,371.0295 C61.41,377.7695 75.66,385.7695 89,391.7295 C106.29,399.4495 125.6,406.5195 143.43,412.4595 " fill="none" id="Viewer-&gt;UC6" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="148.41,414.0995,141.1068,407.4917,143.6595,412.5398,138.6113,415.0925,148.41,414.0995" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[70cc62644361074727a6a9c16ec45d2e]
+link Viewer to UC7--><path d="M41.34,396.7495 C50.81,420.7195 66.18,450.2695 89,468.7295 C104.51,481.2795 124.5,489.1895 143.5,494.1895 " fill="none" id="Viewer-&gt;UC7" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="148.82,495.5195,141.0589,489.4561,143.9693,494.3068,139.1186,497.2172,148.82,495.5195" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[b475581f9687b4ee21b7bfd0f58adc51]
+link Viewer to UC8--><path d="M31.93,396.8695 C37.02,437.0795 50.93,498.8595 89,535.7295 C102.05,548.3695 119.5,556.4695 136.9,561.6395 " fill="none" id="Viewer-&gt;UC8" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="141.8,563.0295,134.2229,556.7376,136.9876,561.6729,132.0523,564.4375,141.8,563.0295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[dc2112aa7c2c2dfaba3189c8dda5fa5d]
+link Viewer to UC9--><path d="M33.8,396.7995 C42.13,458.5495 61.1,574.7895 89,604.7295 C99.97,616.4995 114.67,624.5495 129.92,630.0395 " fill="none" id="Viewer-&gt;UC9" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="134.67,631.6595,127.4388,624.9729,129.9367,630.0484,124.8611,632.5463,134.67,631.6595" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[6b9c719ed2ae7dfc9ead858bf9958d32]
+link UC1 to SAVE--><path d="M242.65,98.9095 C259.82,104.5095 280.62,111.5995 299,118.7295 C341.11,135.0695 352.29,138.1995 392,159.7295 C417.58,173.5995 445.2,191.9695 464.58,205.4695 " fill="none" id="UC1-&gt;SAVE" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="468.83,208.4495,463.733,200.0221,464.7278,205.5908,459.1591,206.5856,468.83,208.4495" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="330" y="127.3232">«include»</text><!--MD5=[ab43d46fe745d48b486fd45b29a633cb]
+link UC2 to SAVE--><path d="M256.62,165.9995 C307.6,178.6095 386.63,198.1595 438.34,210.9495 " fill="none" id="UC2-&gt;SAVE" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="443.26,212.1695,435.4821,206.1276,438.4059,210.9703,433.5633,213.8941,443.26,212.1695" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="330" y="181.3232">«include»</text><!--MD5=[5ce9de1217a6bb45a66d96a774a4d138]
+link UC3 to SAVE--><path d="M281.73,223.7295 C323.43,223.7295 375.17,223.7295 416.64,223.7295 " fill="none" id="UC3-&gt;SAVE" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="421.65,223.7295,412.65,219.7295,416.65,223.7295,412.65,227.7295,421.65,223.7295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="330" y="220.3232">«include»</text><!--MD5=[a4b11f70a7e5caf08ac21e3d32075885]
+link UC4 to SAVE--><path d="M251.56,280.9595 C289.08,272.6495 344.13,260.2695 392,248.7295 C407.34,245.0295 423.98,240.8495 439.12,236.9795 " fill="none" id="UC4-&gt;SAVE" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="444.19,235.6795,434.4782,234.0423,439.3469,236.9224,436.4668,241.7912,444.19,235.6795" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="330" y="245.3232">«include»</text><!--MD5=[6a4bc8033a607b84497fce3eca705890]
+link UC9 to SAVE--><path d="M261.38,627.3295 C274.8,621.8795 288.36,614.5295 299,604.7295 C413.88,498.9395 469.16,308.5995 485.03,245.0495 " fill="none" id="UC9-&gt;SAVE" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="486.28,239.9895,480.2597,247.7841,485.0942,244.8469,488.0315,249.6814,486.28,239.9895" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="330" y="483.3232">«include»</text><!--MD5=[d381a0cfb693b09bd58b7fb383849c70]
+@startuml use-cases
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title CineShelf - use cases
+left to right direction
+actor Viewer
+rectangle CineShelf {
+  usecase "UC1 Add title" as UC1
+  usecase "UC2 Log progress" as UC2
+  usecase "UC3 Change status" as UC3
+  usecase "UC4 Rate title" as UC4
+  usecase "UC5 Search library" as UC5
+  usecase "UC6 Get recommendation" as UC6
+  usecase "UC7 View stats" as UC7
+  usecase "UC8 Export report" as UC8
+  usecase "UC9 Undo last change" as UC9
+  usecase "Auto-save library" as SAVE
+}
+Viewer - -> UC1
+Viewer - -> UC2
+Viewer - -> UC3
+Viewer - -> UC4
+Viewer - -> UC5
+Viewer - -> UC6
+Viewer - -> UC7
+Viewer - -> UC8
+Viewer - -> UC9
+UC1 ..> SAVE : <<include>>
+UC2 ..> SAVE : <<include>>
+UC3 ..> SAVE : <<include>>
+UC4 ..> SAVE : <<include>>
+UC9 ..> SAVE : <<include>>
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

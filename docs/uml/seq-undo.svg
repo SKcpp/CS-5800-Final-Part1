@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="456px" preserveAspectRatio="none" style="width:1145px;height:456px;" version="1.1" viewBox="0 0 1145 456" width="1145px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="107" x="517.5" y="22.5938">CineShelf - undo</text><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="26" x2="26" y1="111.459" y2="369.2949"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="275.5" x2="275.5" y1="111.459" y2="369.2949"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="480.5" x2="480.5" y1="111.459" y2="369.2949"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="601.5" x2="601.5" y1="111.459" y2="369.2949"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="750.5" x2="750.5" y1="111.459" y2="369.2949"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="1024" x2="1024" y1="111.459" y2="369.2949"/><line style="stroke: #999999; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="1097" x2="1097" y1="111.459" y2="369.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="30" x="8" y="108.3232">User</text><ellipse cx="26" cy="42.7295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 2.0;"/><path d="M26,50.7295 L26,77.7295 M13,58.7295 L39,58.7295 M26,77.7295 L13,92.7295 M26,77.7295 L39,92.7295 " fill="none" style="stroke: #333333; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="30" x="8" y="380.8887">User</text><ellipse cx="26" cy="394.0244" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 2.0;"/><path d="M26,402.0244 L26,429.0244 M13,410.0244 L39,410.0244 M26,429.0244 L13,444.0244 M26,429.0244 L39,444.0244 " fill="none" style="stroke: #333333; stroke-width: 2.0;"/><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="91" x="230.5" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="77" x="237.5" y="100.3232">ConsoleApp</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="91" x="230.5" y="368.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="77" x="237.5" y="387.8887">ConsoleApp</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="101" x="430.5" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="87" x="437.5" y="100.3232">LibraryFacade</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="101" x="430.5" y="368.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="87" x="437.5" y="387.8887">LibraryFacade</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="121" x="541.5" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="107" x="548.5" y="100.3232">CommandHistory</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="121" x="541.5" y="368.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="107" x="548.5" y="387.8887">CommandHistory</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="156" x="672.5" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="142" x="679.5" y="100.3232">LogProgressCommand</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="156" x="672.5" y="368.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="142" x="679.5" y="387.8887">LogProgressCommand</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="53" x="998" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="39" x="1005" y="100.3232">Series</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="53" x="998" y="368.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="39" x="1005" y="387.8887">Series</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="73" x="1061" y="80.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="59" x="1068" y="100.3232">EventBus</text><rect fill="#FFFFFF" height="29.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="73" x="1061" y="368.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="59" x="1068" y="387.8887">EventBus</text><polygon fill="#333333" points="264,139.1885,274,143.1885,264,147.1885,268,143.1885" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="26" x2="270" y1="143.1885" y2="143.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="20" x="33" y="138.0527">"9"</text><polygon fill="#333333" points="469,168.918,479,172.918,469,176.918,473,172.918" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="276" x2="475" y1="172.918" y2="172.918"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="42" x="283" y="167.7822">undo()</text><polygon fill="#333333" points="590,198.6475,600,202.6475,590,206.6475,594,202.6475" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="481" x2="596" y1="202.6475" y2="202.6475"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="67" x="488" y="197.5117">undoLast()</text><polygon fill="#333333" points="738.5,228.377,748.5,232.377,738.5,236.377,742.5,232.377" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="602" x2="744.5" y1="232.377" y2="232.377"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="42" x="609" y="227.2412">undo()</text><polygon fill="#333333" points="1012.5,258.1064,1022.5,262.1064,1012.5,266.1064,1016.5,262.1064" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="750.5" x2="1018.5" y1="262.1064" y2="262.1064"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="250" x="757.5" y="256.9707">restore(snapshot taken before execute)</text><polygon fill="#333333" points="1085.5,287.8359,1095.5,291.8359,1085.5,295.8359,1089.5,291.8359" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="481" x2="1091.5" y1="291.8359" y2="291.8359"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="260" x="488" y="286.7002">publish(CHANGE_UNDONE) -&gt; auto-save</text><polygon fill="#333333" points="287,317.5654,277,321.5654,287,325.5654,283,321.5654" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="281" x2="480" y1="321.5654" y2="321.5654"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="181" x="293" y="316.4297">"log progress on Severance"</text><polygon fill="#333333" points="37,347.2949,27,351.2949,37,355.2949,33,351.2949" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="31" x2="275" y1="351.2949" y2="351.2949"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="226" x="43" y="346.1592">"Undid: log progress on Severance"</text><!--MD5=[b1f832399a23c72a51155a5124654f34]
+@startuml seq-undo
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title CineShelf - undo
+actor User
+participant ConsoleApp as CLI
+participant LibraryFacade as F
+participant CommandHistory as H
+participant LogProgressCommand as C
+participant Series as T
+participant EventBus as B
+
+User -> CLI : "9"
+CLI -> F : undo()
+F -> H : undoLast()
+H -> C : undo()
+C -> T : restore(snapshot taken before execute)
+F -> B : publish(CHANGE_UNDONE) -> auto-save
+F - -> CLI : "log progress on Severance"
+CLI - -> User : "Undid: log progress on Severance"
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

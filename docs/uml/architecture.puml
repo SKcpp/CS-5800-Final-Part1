@@ -1,0 +1,44 @@
+@startuml architecture
+!include style.iuml
+title CineShelf - layered monolith (one process, one jar)
+top to bottom direction
+rectangle "Console (presentation)" as P {
+  component "ConsoleApp\nTitleFormatter" as CLI
+}
+rectangle "Application" as A {
+  component "LibraryFacade\n<<Facade>>" as F
+  component "CineShelfApplication\n(composition root)" as W
+}
+rectangle "Application services" as S {
+  component "Commands\nCommand, CommandHistory" as CMD
+  component "Events\nEventBus, listeners" as EVT
+  component "Recommendations\nstrategies" as REC
+  component "Export\nexporters" as EXP
+}
+rectangle "Domain (no I/O)" as D {
+  component "Title / Movie / Series" as T
+  component "WatchState objects" as ST
+  component "TitleBuilder / TitleFactory" as B
+}
+rectangle "Storage" as I {
+  interface TitleRepository as R
+  component JsonFileTitleRepository as J
+}
+database "library.json" as FILE
+
+CLI --> F
+W ..> F : builds
+F --> CMD
+F --> EVT
+F --> REC
+F --> EXP
+F --> R
+F --> B
+CMD --> T
+REC --> T
+EXP --> T
+EVT --> R
+T --> ST
+J ..|> R
+J --> FILE
+@enduml

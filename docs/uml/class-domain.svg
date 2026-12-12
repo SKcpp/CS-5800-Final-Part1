@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="845px" preserveAspectRatio="none" style="width:972px;height:845px;" version="1.1" viewBox="0 0 972 845" width="972px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="494" x="242.5" y="12.5938">CineShelf - domain: Title hierarchy, Builder, Factory, State, Memento, Singleton</text><!--MD5=[90111e5cdc788a7ef73a3273c23dcc2b]
+class Title--><rect fill="#FFFFFF" height="329.1309" id="Title" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="187" x="97.5" y="210.2295"/><ellipse cx="174.5" cy="225.2295" fill="#A9DCDF" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M173.9063,221.4639 L173.0313,225.3389 L174.7969,225.3389 L173.9063,221.4639 Z M172.7656,219.7451 L175.0625,219.7451 L177.625,229.2295 L175.75,229.2295 L175.1563,226.8857 L172.6563,226.8857 L172.0781,229.2295 L170.2031,229.2295 L172.7656,219.7451 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="25" x="193.5" y="229.9585">Title</text><line style="stroke: #333333; stroke-width: 1.5;" x1="98.5" x2="283.5" y1="240.2295" y2="240.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="44" x="103.5" y="256.8232">-id : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="88" x="103.5" y="272.5527">-name : String</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="103.5" y="288.2822">-year : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="137" x="103.5" y="304.0117">-genres : List&lt;String&gt;</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="130" x="103.5" y="319.7412">-runtimeMinutes : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="118" x="103.5" y="335.4707">-state : WatchState</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="97" x="103.5" y="351.2002">-rating : Integer</text><line style="stroke: #333333; stroke-width: 1.5;" x1="98.5" x2="283.5" y1="358.3359" y2="358.3359"/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="112" x="103.5" y="374.9297">+type() : TitleType</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="175" x="103.5" y="390.6592">+logProgress(episodes : int)</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="113" x="103.5" y="406.3887">+sittingsLeft() : int</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="149" x="103.5" y="422.1182">+minutesWatched() : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="46" x="103.5" y="437.8477">+start()</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="48" x="103.5" y="453.5771">+drop()</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="66" x="103.5" y="469.3066">+resume()</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="100" x="103.5" y="485.0361">+rate(stars : int)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="145" x="103.5" y="500.7656">+status() : WatchStatus</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="172" x="103.5" y="516.4951">+snapshot() : TitleSnapshot</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="167" x="103.5" y="532.2246">+restore(s : TitleSnapshot)</text><!--MD5=[e69084ab16b022bdbef99762ea85e9d6]
+class Movie--><rect fill="#FFFFFF" height="30" id="Movie" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="68" x="626" y="592.7295"/><ellipse cx="640" cy="607.7295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M641.8594,611.9639 Q641.4219,612.1826 640.9219,612.292 Q640.4375,612.417 639.9063,612.417 Q637.9844,612.417 636.9688,611.1514 Q635.9688,609.8857 635.9688,607.4951 Q635.9688,605.1045 636.9688,603.8389 Q637.9844,602.5732 639.9063,602.5732 Q640.4375,602.5732 640.9375,602.6982 Q641.4375,602.8076 641.8594,603.042 L641.8594,605.1201 Q641.375,604.6826 640.9219,604.4795 Q640.4688,604.2607 639.9844,604.2607 Q638.9688,604.2607 638.4375,605.0889 Q637.9063,605.9014 637.9063,607.4951 Q637.9063,609.1045 638.4375,609.917 Q638.9688,610.7295 639.9844,610.7295 Q640.4688,610.7295 640.9219,610.5264 Q641.375,610.3232 641.8594,609.8701 L641.8594,611.9639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="38" x="653" y="612.4585">Movie</text><!--MD5=[11ce86fd4409221905d4cddf5201631a]
+class Series--><rect fill="#FFFFFF" height="69.459" id="Series" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="157" x="581.5" y="470.2295"/><ellipse cx="636.5" cy="485.2295" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M638.3594,489.4639 Q637.9219,489.6826 637.4219,489.792 Q636.9375,489.917 636.4063,489.917 Q634.4844,489.917 633.4688,488.6514 Q632.4688,487.3857 632.4688,484.9951 Q632.4688,482.6045 633.4688,481.3389 Q634.4844,480.0732 636.4063,480.0732 Q636.9375,480.0732 637.4375,480.1982 Q637.9375,480.3076 638.3594,480.542 L638.3594,482.6201 Q637.875,482.1826 637.4219,481.9795 Q636.9688,481.7607 636.4844,481.7607 Q635.4688,481.7607 634.9375,482.5889 Q634.4063,483.4014 634.4063,484.9951 Q634.4063,486.6045 634.9375,487.417 Q635.4688,488.2295 636.4844,488.2295 Q636.9688,488.2295 637.4219,488.0264 Q637.875,487.8232 638.3594,487.3701 L638.3594,489.4639 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="39" x="655.5" y="489.9585">Series</text><line style="stroke: #333333; stroke-width: 1.5;" x1="582.5" x2="737.5" y1="500.2295" y2="500.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="116" x="587.5" y="516.8232">-totalEpisodes : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="145" x="587.5" y="532.5527">-episodesWatched : int</text><!--MD5=[573df38e69fac475886982c02981488f]
+class WatchState--><rect fill="#FFFFFF" height="175.2949" id="WatchState" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="222" x="549" y="119.2295"/><ellipse cx="620.5" cy="139.959" fill="#B4A7E5" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M617.5938,136.6309 L617.5938,134.9746 L623.2344,134.9746 L623.2344,136.6309 L621.3438,136.6309 L621.3438,142.8027 L623.2344,142.8027 L623.2344,144.459 L617.5938,144.459 L617.5938,142.8027 L619.4844,142.8027 L619.4844,136.6309 L617.5938,136.6309 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="47" x="651.5" y="136.8232">«State»</text><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="71" x="639.5" y="152.5527">WatchState</text><line style="stroke: #333333; stroke-width: 1.5;" x1="550" x2="770" y1="160.6885" y2="160.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="145" x="555" y="177.2822">+status() : WatchStatus</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="170" x="555" y="193.0117">+start(t : Title) : WatchState</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="172" x="555" y="208.7412">+drop(t : Title) : WatchState</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="190" x="555" y="224.4707">+resume(t : Title) : WatchState</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="180" x="555" y="240.2002">+watch(t : Title) : WatchState</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="177" x="555" y="255.9297">+finish(t : Title) : WatchState</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="150" x="555" y="271.6592">+checkCanRate(t : Title)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="210" x="555" y="287.3887">+of(s : WatchStatus) : WatchState</text><!--MD5=[65a4ff7d187c8d6b4232ed4d4fa4a4f0]
+class PlannedState--><rect fill="#FFFFFF" height="65.1885" id="PlannedState" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="111" x="841" y="24.2295"/><ellipse cx="855" cy="44.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M856.8594,49.1934 Q856.4219,49.4121 855.9219,49.5215 Q855.4375,49.6465 854.9063,49.6465 Q852.9844,49.6465 851.9688,48.3809 Q850.9688,47.1152 850.9688,44.7246 Q850.9688,42.334 851.9688,41.0684 Q852.9844,39.8027 854.9063,39.8027 Q855.4375,39.8027 855.9375,39.9277 Q856.4375,40.0371 856.8594,40.2715 L856.8594,42.3496 Q856.375,41.9121 855.9219,41.709 Q855.4688,41.4902 854.9844,41.4902 Q853.9688,41.4902 853.4375,42.3184 Q852.9063,43.1309 852.9063,44.7246 Q852.9063,46.334 853.4375,47.1465 Q853.9688,47.959 854.9844,47.959 Q855.4688,47.959 855.9219,47.7559 Q856.375,47.5527 856.8594,47.0996 L856.8594,49.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="73" x="872" y="41.8232">«Singleton»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="81" x="868" y="57.5527">PlannedState</text><line style="stroke: #333333; stroke-width: 1.5;" x1="842" x2="951" y1="65.6885" y2="65.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="75" x="847" y="82.2822">+INSTANCE</text><!--MD5=[03200e7def46f91bf56af73657dbe5bc]
+class WatchingState--><rect fill="#FFFFFF" height="65.1885" id="WatchingState" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="119" x="837" y="124.2295"/><ellipse cx="851" cy="144.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M852.8594,149.1934 Q852.4219,149.4121 851.9219,149.5215 Q851.4375,149.6465 850.9063,149.6465 Q848.9844,149.6465 847.9688,148.3809 Q846.9688,147.1152 846.9688,144.7246 Q846.9688,142.334 847.9688,141.0684 Q848.9844,139.8027 850.9063,139.8027 Q851.4375,139.8027 851.9375,139.9277 Q852.4375,140.0371 852.8594,140.2715 L852.8594,142.3496 Q852.375,141.9121 851.9219,141.709 Q851.4688,141.4902 850.9844,141.4902 Q849.9688,141.4902 849.4375,142.3184 Q848.9063,143.1309 848.9063,144.7246 Q848.9063,146.334 849.4375,147.1465 Q849.9688,147.959 850.9844,147.959 Q851.4688,147.959 851.9219,147.7559 Q852.375,147.5527 852.8594,147.0996 L852.8594,149.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="73" x="872" y="141.8232">«Singleton»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="89" x="864" y="157.5527">WatchingState</text><line style="stroke: #333333; stroke-width: 1.5;" x1="838" x2="955" y1="165.6885" y2="165.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="75" x="843" y="182.2822">+INSTANCE</text><!--MD5=[c15b6c8ed87235ab3d2a0f2efc1aac7c]
+class CompletedState--><rect fill="#FFFFFF" height="65.1885" id="CompletedState" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="129" x="832" y="224.2295"/><ellipse cx="846" cy="244.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M847.8594,249.1934 Q847.4219,249.4121 846.9219,249.5215 Q846.4375,249.6465 845.9063,249.6465 Q843.9844,249.6465 842.9688,248.3809 Q841.9688,247.1152 841.9688,244.7246 Q841.9688,242.334 842.9688,241.0684 Q843.9844,239.8027 845.9063,239.8027 Q846.4375,239.8027 846.9375,239.9277 Q847.4375,240.0371 847.8594,240.2715 L847.8594,242.3496 Q847.375,241.9121 846.9219,241.709 Q846.4688,241.4902 845.9844,241.4902 Q844.9688,241.4902 844.4375,242.3184 Q843.9063,243.1309 843.9063,244.7246 Q843.9063,246.334 844.4375,247.1465 Q844.9688,247.959 845.9844,247.959 Q846.4688,247.959 846.9219,247.7559 Q847.375,247.5527 847.8594,247.0996 L847.8594,249.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="73" x="872" y="241.8232">«Singleton»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="99" x="859" y="257.5527">CompletedState</text><line style="stroke: #333333; stroke-width: 1.5;" x1="833" x2="960" y1="265.6885" y2="265.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="75" x="838" y="282.2822">+INSTANCE</text><!--MD5=[86488fd9f6882d7244f582d521558205]
+class DroppedState--><rect fill="#FFFFFF" height="65.1885" id="DroppedState" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="115" x="839" y="324.2295"/><ellipse cx="853" cy="344.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M854.8594,349.1934 Q854.4219,349.4121 853.9219,349.5215 Q853.4375,349.6465 852.9063,349.6465 Q850.9844,349.6465 849.9688,348.3809 Q848.9688,347.1152 848.9688,344.7246 Q848.9688,342.334 849.9688,341.0684 Q850.9844,339.8027 852.9063,339.8027 Q853.4375,339.8027 853.9375,339.9277 Q854.4375,340.0371 854.8594,340.2715 L854.8594,342.3496 Q854.375,341.9121 853.9219,341.709 Q853.4688,341.4902 852.9844,341.4902 Q851.9688,341.4902 851.4375,342.3184 Q850.9063,343.1309 850.9063,344.7246 Q850.9063,346.334 851.4375,347.1465 Q851.9688,347.959 852.9844,347.959 Q853.4688,347.959 853.9219,347.7559 Q854.375,347.5527 854.8594,347.0996 L854.8594,349.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="73" x="872" y="341.8232">«Singleton»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="85" x="866" y="357.5527">DroppedState</text><line style="stroke: #333333; stroke-width: 1.5;" x1="840" x2="953" y1="365.6885" y2="365.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="75" x="845" y="382.2822">+INSTANCE</text><!--MD5=[326356ae17529e38aa3083caa6dcc781]
+class TitleBuilder--><rect fill="#FFFFFF" height="143.8359" id="TitleBuilder" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="287" x="47.5" y="690.7295"/><ellipse cx="152" cy="711.459" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M153.8594,715.6934 Q153.4219,715.9121 152.9219,716.0215 Q152.4375,716.1465 151.9063,716.1465 Q149.9844,716.1465 148.9688,714.8809 Q147.9688,713.6152 147.9688,711.2246 Q147.9688,708.834 148.9688,707.5684 Q149.9844,706.3027 151.9063,706.3027 Q152.4375,706.3027 152.9375,706.4277 Q153.4375,706.5371 153.8594,706.7715 L153.8594,708.8496 Q153.375,708.4121 152.9219,708.209 Q152.4688,707.9902 151.9844,707.9902 Q150.9688,707.9902 150.4375,708.8184 Q149.9063,709.6309 149.9063,711.2246 Q149.9063,712.834 150.4375,713.6465 Q150.9688,714.459 151.9844,714.459 Q152.4688,714.459 152.9219,714.2559 Q153.375,714.0527 153.8594,713.5996 L153.8594,715.6934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="59" x="176.5" y="708.3232">«Builder»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="70" x="171" y="724.0527">TitleBuilder</text><line style="stroke: #333333; stroke-width: 1.5;" x1="48.5" x2="333.5" y1="732.1885" y2="732.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="275" x="53.5" y="748.7822">+TitleBuilder(type : TitleType, name : String)</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="162" x="53.5" y="764.5117">+year(y : int) : TitleBuilder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="240" x="53.5" y="780.2412">+genres(g : List&lt;String&gt;) : TitleBuilder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="236" x="53.5" y="795.9707">+runtimeMinutes(m : int) : TitleBuilder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="193" x="53.5" y="811.7002">+episodes(n : int) : TitleBuilder</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="118" x="53.5" y="827.4297">+build() : TitleSpec</text><!--MD5=[3ccbc60cebf612484b645a5c2f21c9dc]
+class TitleSpec--><rect fill="#FFFFFF" height="41.459" id="TitleSpec" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="87" x="616.5" y="696.2295"/><ellipse cx="630.5" cy="716.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M632.3594,721.1934 Q631.9219,721.4121 631.4219,721.5215 Q630.9375,721.6465 630.4063,721.6465 Q628.4844,721.6465 627.4688,720.3809 Q626.4688,719.1152 626.4688,716.7246 Q626.4688,714.334 627.4688,713.0684 Q628.4844,711.8027 630.4063,711.8027 Q630.9375,711.8027 631.4375,711.9277 Q631.9375,712.0371 632.3594,712.2715 L632.3594,714.3496 Q631.875,713.9121 631.4219,713.709 Q630.9688,713.4902 630.4844,713.4902 Q629.4688,713.4902 628.9375,714.3184 Q628.4063,715.1309 628.4063,716.7246 Q628.4063,718.334 628.9375,719.1465 Q629.4688,719.959 630.4844,719.959 Q630.9688,719.959 631.4219,719.7559 Q631.875,719.5527 632.3594,719.0996 L632.3594,721.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="56" x="644" y="713.8232">«record»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="57" x="643.5" y="729.5527">TitleSpec</text><!--MD5=[498f81b2906f0ecd40f299307abe1c6f]
+class TitleFactory--><rect fill="#FFFFFF" height="80.918" id="TitleFactory" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="370" x="6" y="574.2295"/><ellipse cx="151" cy="594.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M152.8594,599.1934 Q152.4219,599.4121 151.9219,599.5215 Q151.4375,599.6465 150.9063,599.6465 Q148.9844,599.6465 147.9688,598.3809 Q146.9688,597.1152 146.9688,594.7246 Q146.9688,592.334 147.9688,591.0684 Q148.9844,589.8027 150.9063,589.8027 Q151.4375,589.8027 151.9375,589.9277 Q152.4375,590.0371 152.8594,590.2715 L152.8594,592.3496 Q152.375,591.9121 151.9219,591.709 Q151.4688,591.4902 150.9844,591.4902 Q149.9688,591.4902 149.4375,592.3184 Q148.9063,593.1309 148.9063,594.7246 Q148.9063,596.334 149.4375,597.1465 Q149.9688,597.959 150.9844,597.959 Q151.4688,597.959 151.9219,597.7559 Q152.375,597.5527 152.8594,597.0996 L152.8594,599.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="63" x="174.5" y="591.8232">«Factory»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="170" y="607.5527">TitleFactory</text><line style="stroke: #333333; stroke-width: 1.5;" x1="7" x2="375" y1="615.6885" y2="615.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="241" x="12" y="632.2822">+create(id : int, spec : TitleSpec) : Title</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="358" x="12" y="648.0117">+restore(id : int, spec : TitleSpec, s : TitleSnapshot) : Title</text><!--MD5=[465dd0bb552fbc18c16d15e60cc17d1f]
+class TitleSnapshot--><rect fill="#FFFFFF" height="96.6475" id="TitleSnapshot" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="151" x="584.5" y="329.2295"/><ellipse cx="615.15" cy="349.959" fill="#ADD1B2" rx="10" ry="10" style="stroke: #333333; stroke-width: 1.0;"/><path d="M617.0094,354.1934 Q616.5719,354.4121 616.0719,354.5215 Q615.5875,354.6465 615.0563,354.6465 Q613.1344,354.6465 612.1188,353.3809 Q611.1188,352.1152 611.1188,349.7246 Q611.1188,347.334 612.1188,346.0684 Q613.1344,344.8027 615.0563,344.8027 Q615.5875,344.8027 616.0875,344.9277 Q616.5875,345.0371 617.0094,345.2715 L617.0094,347.3496 Q616.525,346.9121 616.0719,346.709 Q615.6188,346.4902 615.1344,346.4902 Q614.1188,346.4902 613.5875,347.3184 Q613.0563,348.1309 613.0563,349.7246 Q613.0563,351.334 613.5875,352.1465 Q614.1188,352.959 615.1344,352.959 Q615.6188,352.959 616.0719,352.7559 Q616.525,352.5527 617.0094,352.0996 L617.0094,354.1934 Z "/><text fill="#000000" font-family="Helvetica" font-size="13" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="73" x="637.35" y="346.8232">«Memento»</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="84" x="631.85" y="362.5527">TitleSnapshot</text><line style="stroke: #333333; stroke-width: 1.5;" x1="585.5" x2="734.5" y1="370.6885" y2="370.6885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="126" x="590.5" y="387.2822">status : WatchStatus</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="139" x="590.5" y="403.0117">episodesWatched : int</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="91" x="590.5" y="418.7412">rating : Integer</text><!--MD5=[828d9399d062251602260d6d96686cda]
+reverse link Title to Movie--><path d="M303.18,422.6395 C336.26,436.8595 372.58,452.4495 406,466.7295 C456.18,488.1695 476.44,480.5795 519,514.7295 C536.89,529.0795 531.34,542.0895 549,556.7295 C571.68,575.5395 602.46,589.0295 625.68,597.3895 " fill="none" id="Title&lt;-Movie" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="none" points="300.26,428.9995,284.66,414.6695,305.8,416.1395,300.26,428.9995" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[57939ffc0bd9592939c61c641525aed0]
+reverse link Title to Series--><path d="M303.99,404.0195 C367.23,420.7695 447.67,442.4395 519,462.7295 C539.26,468.4895 561.1,474.9295 581.36,481.0095 " fill="none" id="Title&lt;-Series" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="none" points="302.06,410.7495,284.52,398.8695,305.64,397.2195,302.06,410.7495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[ac215ddc1685ec33b5c768a7daed7947]
+reverse link WatchState to PlannedState--><path d="M787.92,125.5395 C807.98,112.7195 827.65,100.1295 844.58,89.2995 " fill="none" id="WatchState&lt;-PlannedState" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="791.66,131.4595,771.04,136.3395,784.12,119.6695,791.66,131.4595" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[5cc22ae85fd0446a0ad6706c51f5c983]
+reverse link WatchState to WatchingState--><path d="M790.76,179.0595 C806.86,175.6295 822.65,172.2595 836.88,169.2295 " fill="none" id="WatchState&lt;-WatchingState" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="792.06,185.9395,771.04,183.2695,789.14,172.2495,792.06,185.9395" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[717d736c071dcd5e4ec25c0eba25e8ce]
+reverse link WatchState to CompletedState--><path d="M791.06,234.4595 C805.16,237.4695 819.01,240.4195 831.79,243.1495 " fill="none" id="WatchState&lt;-CompletedState" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="789.14,241.2095,771.04,230.1895,792.06,227.5195,789.14,241.2095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[526e2cc8e4fffaea1db5dd1dc3171487]
+reverse link WatchState to DroppedState--><path d="M787.92,287.9195 C807.98,300.7395 827.65,313.3295 844.58,324.1595 " fill="none" id="WatchState&lt;-DroppedState" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="784.12,293.7895,771.04,277.1195,791.66,281.9995,784.12,293.7895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[3e36276a0152beb261ee3a6331809e2e]
+link Title to WatchState--><path d="M295.8313,337.3767 C295.8313,337.3767 462.2,277.5295 536.73,250.7195 " fill="none" id="Title-WatchState" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="548.98,246.3095,539.1573,245.5928,544.2753,248.0023,541.8658,253.1203,548.98,246.3095" style="stroke: #333333; stroke-width: 1.0;"/><line style="stroke: #333333; stroke-width: 1.0;" x1="544.2753" x2="536.75" y1="248.0023" y2="250.7095"/><polygon fill="#FFFFFF" points="284.54,341.4395,291.5399,343.1719,295.8313,337.3767,288.8314,335.6443,284.54,341.4395" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="79" x="423" y="258.3232">current state</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="535.9981" y="262.2288">1</text><!--MD5=[49be07283b8e1859bd8b565d7220814f]
+link TitleBuilder to TitleSpec--><path d="M334.9,760.7595 C392.3,758.6595 458.98,754.5795 519,746.7295 C550.09,742.6695 584.54,735.3195 611.48,728.9195 " fill="none" id="TitleBuilder-&gt;TitleSpec" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="616.42,727.7295,606.733,725.9511,611.5594,728.9018,608.6087,733.7281,616.42,727.7295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="37" x="444" y="743.3232">builds</text><!--MD5=[b332e033be7b6aecfd124c3cb2b7ae2d]
+link TitleFactory to TitleSpec--><path d="M376.24,654.9695 C461.67,673.6295 556.31,694.2995 611.57,706.3695 " fill="none" id="TitleFactory-&gt;TitleSpec" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="616.47,707.4395,608.5195,701.6266,611.5831,706.3821,606.8276,709.4457,616.47,707.4395" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="35" x="445" y="658.3232">reads</text><!--MD5=[b890bbef7304ec85e661e40ddb20e070]
+link TitleFactory to Movie--><path d="M376.24,611.9695 C466.68,610.6095 567.46,609.0995 620.89,608.2995 " fill="none" id="TitleFactory-&gt;Movie" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="625.91,608.2295,616.8428,604.3843,620.9107,608.3152,616.9799,612.3832,625.91,608.2295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="46" x="439.5" y="606.3232">creates</text><!--MD5=[3ec6320a20f7df19d2c1b93de460490f]
+link TitleFactory to Series--><path d="M364.24,574.1595 C436.8,557.0695 517.86,537.9695 576.58,524.1395 " fill="none" id="TitleFactory-&gt;Series" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="581.48,522.9895,571.7992,521.1777,576.6154,524.145,573.6481,528.9612,581.48,522.9895" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="46" x="439.5" y="536.3232">creates</text><!--MD5=[2c90687254fb358319596952da32e942]
+link Title to TitleSnapshot--><path d="M284.54,375.3195 C370.54,375.8795 497.29,376.6895 579.01,377.2195 " fill="none" id="Title-&gt;TitleSnapshot" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="584.33,377.2495,575.3646,373.1725,579.3302,377.2066,575.296,381.1722,584.33,377.2495" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="111" x="407" y="372.3232">creates / restores</text><!--MD5=[f1f5b6291d8a4844abe6bf3f0e9d73f4]
+@startuml class-domain
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title CineShelf - domain: Title hierarchy, Builder, Factory, State, Memento, Singleton
+left to right direction
+
+abstract class Title {
+  - id : int
+  - name : String
+  - year : int
+  - genres : List<String>
+  - runtimeMinutes : int
+  - state : WatchState
+  - rating : Integer
+  + {abstract} type() : TitleType
+  + {abstract} logProgress(episodes : int)
+  + {abstract} sittingsLeft() : int
+  + {abstract} minutesWatched() : int
+  + start()
+  + drop()
+  + resume()
+  + rate(stars : int)
+  + status() : WatchStatus
+  + snapshot() : TitleSnapshot
+  + restore(s : TitleSnapshot)
+}
+class Movie
+class Series {
+  - totalEpisodes : int
+  - episodesWatched : int
+}
+Title <|- - Movie
+Title <|- - Series
+
+interface WatchState <<State>> {
+  + status() : WatchStatus
+  + start(t : Title) : WatchState
+  + drop(t : Title) : WatchState
+  + resume(t : Title) : WatchState
+  + watch(t : Title) : WatchState
+  + finish(t : Title) : WatchState
+  + checkCanRate(t : Title)
+  + {static} of(s : WatchStatus) : WatchState
+}
+class PlannedState <<Singleton>> {
+  + {static} INSTANCE
+}
+class WatchingState <<Singleton>> {
+  + {static} INSTANCE
+}
+class CompletedState <<Singleton>> {
+  + {static} INSTANCE
+}
+class DroppedState <<Singleton>> {
+  + {static} INSTANCE
+}
+WatchState <|.. PlannedState
+WatchState <|.. WatchingState
+WatchState <|.. CompletedState
+WatchState <|.. DroppedState
+Title o- -> "1" WatchState : current state
+
+class TitleBuilder <<Builder>> {
+  + TitleBuilder(type : TitleType, name : String)
+  + year(y : int) : TitleBuilder
+  + genres(g : List<String>) : TitleBuilder
+  + runtimeMinutes(m : int) : TitleBuilder
+  + episodes(n : int) : TitleBuilder
+  + build() : TitleSpec
+}
+class TitleSpec <<record>>
+class TitleFactory <<Factory>> {
+  + create(id : int, spec : TitleSpec) : Title
+  + restore(id : int, spec : TitleSpec, s : TitleSnapshot) : Title
+}
+class TitleSnapshot <<Memento>> {
+  status : WatchStatus
+  episodesWatched : int
+  rating : Integer
+}
+TitleBuilder ..> TitleSpec : builds
+TitleFactory ..> TitleSpec : reads
+TitleFactory ..> Movie : creates
+TitleFactory ..> Series : creates
+Title ..> TitleSnapshot : creates / restores
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

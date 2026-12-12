@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="643px" preserveAspectRatio="none" style="width:1190px;height:643px;" version="1.1" viewBox="0 0 1190 643" width="1190px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="321" x="446" y="12.5938">CineShelf - layered monolith (one process, one jar)</text><!--MD5=[ab4376919c0c48ac6244b94af79c3d81]
+cluster P--><rect fill="#FFFFFF" height="101" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="164" x="791" y="39.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="148" x="799" y="54.3232">Console (presentation)</text><!--MD5=[99eba6e841e10f0e903161ac505afb50]
+cluster A--><rect fill="#FFFFFF" height="231" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="180" x="587" y="39.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="75" x="639.5" y="54.3232">Application</text><!--MD5=[af4e165634b2a4ca3c4688fff127cc50]
+cluster S--><rect fill="#FFFFFF" height="101" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="689" x="380" y="303.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="133" x="658" y="318.3232">Application services</text><!--MD5=[f6e6e24a8096a8e61f901e9be08ab5fd]
+cluster D--><rect fill="#FFFFFF" height="195" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="391" x="788" y="437.7295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="100" x="933.5" y="452.3232">Domain (no I/O)</text><!--MD5=[517f062989df7f7a9c732ce4e07c7d03]
+cluster I--><rect fill="#FFFFFF" height="222.5" rx="4" ry="4" style="stroke: #000000; stroke-width: 1.5;" width="196" x="110" y="311.2295"/><text fill="#000000" font-family="Helvetica" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="51" x="182.5" y="325.8232">Storage</text><!--MD5=[df6a39b053164d23cc3ecae9c3484a54]
+entity CLI--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="106" x="807" y="73.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="802" y="78.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="802" y="115.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="77" x="817" y="96.3232">ConsoleApp</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="86" x="817" y="112.0527">TitleFormatter</text><!--MD5=[22029b2902cbfefb11350e8ee6e306b3]
+entity F--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="107" x="638.5" y="203.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="633.5" y="208.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="633.5" y="245.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="87" x="648.5" y="226.3232">LibraryFacade</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="648.5" y="242.0527">«Facade»</text><!--MD5=[2b0f800f5e291cf066feaf8ec24b2082]
+entity W--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="149" x="602.5" y="73.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="597.5" y="78.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="597.5" y="115.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="129" x="612.5" y="96.3232">CineShelfApplication</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="114" x="612.5" y="112.0527">(composition root)</text><!--MD5=[f2ca4ca4fa8ea39b73ab20043eb8c9e6]
+entity CMD--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="198" x="686" y="337.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="681" y="342.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="681" y="379.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="70" x="696" y="360.3232">Commands</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="178" x="696" y="376.0527">Command, CommandHistory</text><!--MD5=[96bb394016c56be8d686614bb6dd5dfd]
+entity EVT--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="140" x="396" y="337.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="391" y="342.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="391" y="379.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="42" x="406" y="360.3232">Events</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="120" x="406" y="376.0527">EventBus, listeners</text><!--MD5=[bb60de543e8411a6dabc021fa3075c76]
+entity REC--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="134" x="919" y="337.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="914" y="342.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="914" y="379.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="114" x="929" y="360.3232">Recommendations</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="929" y="376.0527">strategies</text><!--MD5=[42e0aa433f5472c28d3f623374b4619a]
+entity EXP--><rect fill="#FFFFFF" height="51.459" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="80" x="571" y="337.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="566" y="342.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="566" y="379.1885"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="40" x="581" y="360.3232">Export</text><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="581" y="376.0527">exporters</text><!--MD5=[1daea32f23ea6c81361d0f13801d7efd]
+entity T--><rect fill="#FFFFFF" height="35.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="149" x="803.5" y="471.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="798.5" y="476.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="798.5" y="497.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="129" x="813.5" y="494.3232">Title / Movie / Series</text><!--MD5=[bd64501f9605593220005f0447f48caa]
+entity ST--><rect fill="#FFFFFF" height="35.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="139" x="808.5" y="580.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="803.5" y="585.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="803.5" y="606.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="119" x="818.5" y="603.3232">WatchState objects</text><!--MD5=[b2d39259b6aeabc16b394deeb0238426]
+entity B--><rect fill="#FFFFFF" height="35.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="175" x="987.5" y="471.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="982.5" y="476.7295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="982.5" y="497.459"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="155" x="997.5" y="494.3232">TitleBuilder / TitleFactory</text><!--MD5=[ca4fca654d8994778fee589c6b3ae58e]
+entity R--><ellipse cx="236" cy="489.7295" fill="#FFFFFF" rx="8" ry="8" style="stroke: #333333; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="190" y="519.3232">TitleRepository</text><!--MD5=[0cfebb0c7f68f9aba321a3cfa8dd0164]
+entity J--><rect fill="#FFFFFF" height="35.7295" rx="4" ry="4" style="stroke: #333333; stroke-width: 1.5;" width="164" x="126" y="345.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="121" y="350.2295"/><rect fill="#FFFFFF" height="5" style="stroke: #333333; stroke-width: 1.5;" width="10" x="121" y="370.959"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="144" x="136" y="367.8232">JsonFileTitleRepository</text><!--MD5=[a1ac4459ee3dd99a4b7cad9458b0aea4]
+entity FILE--><path d="M6,477.2295 C6,467.2295 50,467.2295 50,467.2295 C50,467.2295 94,467.2295 94,477.2295 L94,501.959 C94,511.959 50,511.959 50,511.959 C50,511.959 6,511.959 6,501.959 L6,477.2295 " fill="#FFFFFF" style="stroke: #333333; stroke-width: 1.5;"/><path d="M6,477.2295 C6,487.2295 50,487.2295 50,487.2295 C50,487.2295 94,487.2295 94,477.2295 " fill="none" style="stroke: #333333; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="68" x="16" y="503.8232">library.json</text><!--MD5=[c45e6e5d69e352b5e9d3dcff71965f3a]
+link CLI to F--><path d="M827.61,124.9095 C799.25,146.5095 758.09,177.8795 728.56,200.3695 " fill="none" id="CLI-&gt;F" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="724.29,203.6295,733.876,201.3693,728.2711,200.6044,729.0359,194.9995,724.29,203.6295" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[1c8ecd1783212232f2811c02cb161b16]
+link W to F--><path d="M679.89,124.9095 C682.35,145.8895 685.89,176.0795 688.51,198.4195 " fill="none" id="W-&gt;F" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#333333" points="689.12,203.6295,692.063,194.2306,688.5474,198.6624,684.1157,195.1468,689.12,203.6295" style="stroke: #333333; stroke-width: 1.0;"/><text fill="#000000" font-family="Helvetica" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="37" x="686" y="170.3232">builds</text><!--MD5=[2be4b923d5b0ea15c0e8cfef3445947e]
+link F to CMD--><path d="M709.27,254.7495 C724.9,276.9295 747.93,309.6195 764.49,333.1195 " fill="none" id="F-&gt;CMD" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="767.5,337.3895,765.5751,327.7306,764.6155,333.3054,759.0406,332.3458,767.5,337.3895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[b81a653dcd4c9067bf41ae4116b25b25]
+link F to EVT--><path d="M638.26,252.6595 C612.17,264.3195 580.76,279.4995 554,295.7295 C535.13,307.1695 515.42,321.7895 499.45,334.3995 " fill="none" id="F-&gt;EVT" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="495.47,337.5595,505.0033,335.0862,499.3827,334.4465,500.0224,328.8259,495.47,337.5595" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[c7d29fd22d289be6c300d9ede1bbd86a]
+link F to REC--><path d="M745.91,241.2695 C789.64,251.5595 852.02,269.3295 902,295.7295 C921.56,306.0595 941.07,321.1395 956.36,334.3395 " fill="none" id="F-&gt;REC" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="960.16,337.6395,956.0016,328.7116,956.39,334.3551,950.7465,334.7435,960.16,337.6395" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[0413b7022fa45fcf7a854cd4e32b02c3]
+link F to EXP--><path d="M676.95,254.7495 C663.34,276.9295 643.28,309.6195 628.86,333.1195 " fill="none" id="F-&gt;EXP" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="626.24,337.3895,634.35,331.8012,628.8501,333.1248,627.5265,327.625,626.24,337.3895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[d32fbf48e6d64ea1e1e1ee482152439d]
+link F to R--><path d="M638.23,236.3395 C560.36,246.0395 421.02,266.8695 380,295.7295 C330.06,330.8595 345.19,364.3095 308,412.7295 C289.38,436.9695 264.15,462.1595 249.03,476.5995 " fill="none" id="F-&gt;R" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="245.05,480.3695,254.332,477.0765,248.6771,476.928,248.8256,471.2731,245.05,480.3695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[b2232ed023008429e727fac4ac84f0f4]
+link F to B--><path d="M745.63,231.5295 C839.51,235.0395 1027.57,248.0095 1069,295.7295 C1110.75,343.8195 1093.84,426.8195 1082.34,466.4295 " fill="none" id="F-&gt;B" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="1080.83,471.4995,1087.2311,464.0144,1082.2563,466.7072,1079.5635,461.7324,1080.83,471.4995" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[1f49ff03416bd62d851ab20978b8c386]
+link CMD to T--><path d="M803.37,388.8295 C820.45,411.6795 845.62,445.3795 861.91,467.1995 " fill="none" id="CMD-&gt;T" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="865.05,471.3895,862.85,461.7895,862.05,467.3895,856.45,466.5895,865.05,471.3895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[fe0cff1756e5e1e33ef8ef80d7fd895f]
+link REC to T--><path d="M964.66,388.8295 C944.75,411.7795 915.36,445.6595 896.44,467.4695 " fill="none" id="REC-&gt;T" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="893.04,471.3895,901.9511,467.1952,896.3092,467.6063,895.8981,461.9644,893.04,471.3895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[8fff5ca8a83d086b6d5dac7d310d9814]
+link EXP to T--><path d="M636.41,388.7595 C646.06,397.1695 657.51,406.1095 669,412.7295 C712.97,438.0595 766.88,457.4095 808.94,470.2495 " fill="none" id="EXP-&gt;T" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="813.75,471.7095,806.3053,465.2615,808.9668,470.2531,803.9751,472.9146,813.75,471.7095" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[387210223ec56a71070aebf2818c43e9]
+link EVT to R--><path d="M425.77,388.9095 C408.45,399.3195 387.89,411.3895 369,421.7295 C326.23,445.1395 274.3,470.4195 249.91,482.1095 " fill="none" id="EVT-&gt;R" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="245.14,484.3895,254.9848,484.1061,249.6487,482.2282,251.5267,476.8921,245.14,484.3895" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[dd75b52cd192584207fe3be78ed26964]
+link T to ST--><path d="M878,507.9195 C878,526.2495 878,555.3495 878,575.4295 " fill="none" id="T-&gt;ST" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="878,580.5795,882,571.5795,878,575.5795,874,571.5795,878,580.5795" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[491f36d442e786d36c349e6014c19747]
+link J to R--><path d="M211.83,381.2795 C216.44,401.7595 224.23,436.4195 229.72,460.8195 " fill="none" id="J-&gt;R" style="stroke: #333333; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="236.61,459.5495,234.17,480.5895,222.95,462.6195,236.61,459.5495" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[dab3933290e398f192e8e0193d5081f2]
+link J to FILE--><path d="M179.56,381.2495 C159.45,393.7495 132.22,411.6495 110,429.7295 C97.38,439.9995 84.38,452.5095 73.72,463.3595 " fill="none" id="J-&gt;FILE" style="stroke: #333333; stroke-width: 1.0;"/><polygon fill="#333333" points="70.2,466.9695,79.3488,463.3226,73.6923,463.3913,73.6236,457.7348,70.2,466.9695" style="stroke: #333333; stroke-width: 1.0;"/><!--MD5=[50139d803ef12936da722479e6a0e704]
+@startuml architecture
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #333333
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #999999
+}
+hide empty members
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam queue {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam state {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam sequence {
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantBorderColor #333333
+  LifeLineBorderColor #999999
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+skinparam cloud {
+  BackgroundColor #F4F4F4
+  BorderColor #333333
+}
+skinparam QueueBackgroundColor #FFFFFF
+skinparam QueueBorderColor #333333
+skinparam EntityBackgroundColor #FFFFFF
+skinparam EntityBorderColor #333333
+title CineShelf - layered monolith (one process, one jar)
+top to bottom direction
+rectangle "Console (presentation)" as P {
+  component "ConsoleApp\nTitleFormatter" as CLI
+}
+rectangle "Application" as A {
+  component "LibraryFacade\n<<Facade>>" as F
+  component "CineShelfApplication\n(composition root)" as W
+}
+rectangle "Application services" as S {
+  component "Commands\nCommand, CommandHistory" as CMD
+  component "Events\nEventBus, listeners" as EVT
+  component "Recommendations\nstrategies" as REC
+  component "Export\nexporters" as EXP
+}
+rectangle "Domain (no I/O)" as D {
+  component "Title / Movie / Series" as T
+  component "WatchState objects" as ST
+  component "TitleBuilder / TitleFactory" as B
+}
+rectangle "Storage" as I {
+  interface TitleRepository as R
+  component JsonFileTitleRepository as J
+}
+database "library.json" as FILE
+
+CLI - -> F
+W ..> F : builds
+F - -> CMD
+F - -> EVT
+F - -> REC
+F - -> EXP
+F - -> R
+F - -> B
+CMD - -> T
+REC - -> T
+EXP - -> T
+EVT - -> R
+T - -> ST
+J ..|> R
+J - -> FILE
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 02:22:07 PST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>
